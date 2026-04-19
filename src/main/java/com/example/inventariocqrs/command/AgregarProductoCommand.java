@@ -1,4 +1,11 @@
 package com.example.inventariocqrs.command;
 
-public record AgregarProductoCommand() {
+import java.math.BigDecimal;
+
+public record AgregarProductoCommand(
+	String nombre,
+	String categoria,
+	BigDecimal precioUnitario,
+	int stockInicial
+) {
 }

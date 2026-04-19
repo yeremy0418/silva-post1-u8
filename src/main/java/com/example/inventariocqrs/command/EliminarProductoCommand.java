@@ -1,4 +1,4 @@
 package com.example.inventariocqrs.command;
 
-public record EliminarProductoCommand() {
+public record EliminarProductoCommand(String productoId) {
 }
